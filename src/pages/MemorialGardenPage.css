@@ -1,0 +1,25 @@
+.memorial-garden-page {
+  width: 100vw;
+  min-height: 100svh;
+  overflow-x: hidden;
+  color: var(--color-ink);
+  background:
+    linear-gradient(180deg, rgba(249, 254, 247, 0.9), rgba(255, 250, 242, 0.95)),
+    var(--color-page);
+}
+
+.memorial-garden-page__segments {
+  position: relative;
+  padding: 10px 0 2px;
+}
+
+.garden-empty-state {
+  width: min(100vw - 32px, 430px);
+  margin: 22px auto 10px;
+  padding: 22px 18px;
+  text-align: center;
+  color: var(--color-muted);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px dashed rgba(126, 158, 124, 0.45);
+  border-radius: 8px;
+}

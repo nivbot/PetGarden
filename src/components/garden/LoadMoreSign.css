@@ -1,0 +1,59 @@
+.load-more-sign {
+  width: 100vw;
+  padding: 8px 18px calc(env(safe-area-inset-bottom) + 28px);
+  box-sizing: border-box;
+  text-align: center;
+  background: #fff8ec;
+}
+
+.load-more-sign p {
+  margin: 0 0 10px;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.load-more-sign__button {
+  width: min(100%, 360px);
+  min-height: 58px;
+  padding: 0 18px;
+  color: #3d2a16;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  background:
+    linear-gradient(180deg, rgba(255, 243, 205, 0.92), rgba(207, 147, 78, 0.92)),
+    #cf934e;
+  border: 2px solid rgba(92, 62, 31, 0.38);
+  border-radius: 8px;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.32),
+    0 10px 20px rgba(117, 86, 50, 0.18);
+  text-shadow: 0 1px 0 rgba(255, 246, 223, 0.8);
+}
+
+.load-more-sign__button--ready {
+  width: min(100%, 390px);
+  min-height: 132px;
+  background-image: url('/assets/signs/sign_load_more_transparent.png');
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 0;
+  box-shadow: none;
+}
+
+.load-more-sign__button--ready span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.load-more-sign__button:disabled {
+  color: rgba(68, 52, 37, 0.78);
+  filter: grayscale(0.35);
+  box-shadow: none;
+}

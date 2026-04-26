@@ -1,0 +1,43 @@
+.garden-segment {
+  position: relative;
+  width: 100vw;
+  min-height: 760px;
+  padding: 34px 14px 42px;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: #fff8ec;
+}
+
+.garden-segment__background {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.garden-segment__wash {
+  position: absolute;
+  inset: 0;
+}
+
+.garden-segment__wash {
+  background-image: var(--segment-bg);
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  opacity: 1;
+}
+
+.garden-segment__cards {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 8px;
+  width: min(100%, 430px);
+  margin: 0 auto;
+}
+
+@media (min-width: 520px) {
+  .garden-segment {
+    min-height: 790px;
+  }
+}

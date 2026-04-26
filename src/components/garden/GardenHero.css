@@ -1,0 +1,142 @@
+.garden-hero {
+  position: relative;
+  width: 100vw;
+  min-height: 390px;
+  padding: calc(env(safe-area-inset-top) + 22px) 18px 26px;
+  box-sizing: border-box;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 242, 0.66), rgba(255, 250, 242, 0.2)),
+    var(--hero-bg),
+    var(--color-sky);
+  background-position: center top;
+  background-size: cover;
+}
+
+.garden-hero__illustration {
+  position: absolute;
+  right: -16px;
+  bottom: 2px;
+  display: flex;
+  width: 190px;
+  height: 190px;
+  pointer-events: none;
+}
+
+.garden-hero__illustration img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  opacity: 0.95;
+}
+
+.garden-hero__content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 430px);
+  margin: 0 auto;
+}
+
+.garden-hero__eyebrow {
+  margin: 0 0 8px;
+  color: var(--color-leaf-deep);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.garden-hero h1 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 34px;
+  line-height: 1.14;
+  font-weight: 800;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.52);
+}
+
+.garden-hero__intro {
+  width: min(270px, 76vw);
+  margin: 10px 0 18px;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.garden-hero__search {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.garden-hero__search input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  color: var(--color-ink);
+  font: inherit;
+  background: rgba(255, 252, 244, 0.88);
+  border: 1px solid rgba(126, 158, 124, 0.34);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(89, 111, 91, 0.1);
+  outline: none;
+}
+
+.garden-hero__search input:focus {
+  border-color: rgba(91, 130, 84, 0.75);
+  box-shadow:
+    0 0 0 3px rgba(147, 185, 138, 0.26),
+    0 10px 28px rgba(89, 111, 91, 0.12);
+}
+
+.garden-hero__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.garden-hero__action {
+  position: relative;
+  min-height: 58px;
+  padding: 0;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 0;
+  border-radius: 6px;
+}
+
+.garden-hero__action span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.garden-hero__action--my {
+  background-image: url('/assets/signs/sign_my_cottage_transparent.png');
+}
+
+.garden-hero__action--create {
+  background-image: url('/assets/signs/sign_create_transparent.png');
+}
+
+.garden-hero__count {
+  margin: 13px 0 0;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.garden-hero__count strong {
+  color: var(--color-leaf-deep);
+}
